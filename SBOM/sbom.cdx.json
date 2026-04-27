@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pytest-dev/py"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-py",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-py"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.11.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0371381c5cc2305a869480ad08325796bf21c92d9ad733a3e1c0a03300cd236e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "82a1cdc1c9b4db12bf53fb4cc653ee926d646037c0a6fe499ca56d9b4d81192c"
+        }
+      ],
+      "purl": "pkg:rpm/python3-py@1.11.0-1",
+      "type": "library",
+      "version": "1.11.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "51c75c4126074b472f746a24399ad32f6053d1b34b68d2fa41e558e6f4a98719"
+        }
+      ],
+      "name": "py-1.11.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/98/ff/fec109ceb715d2a6b4c4a85a61af3b40c723a961e8828319fbcb15b868dc/py-1.11.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "py-1.11.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "py",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-py"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-py"
+        }
+      ],
+      "purl": "pkg:pypi/py@1.11.0",
+      "type": "library",
+      "version": "1.11.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pytest-dev/py"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-py",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-py"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.11.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0371381c5cc2305a869480ad08325796bf21c92d9ad733a3e1c0a03300cd236e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "82a1cdc1c9b4db12bf53fb4cc653ee926d646037c0a6fe499ca56d9b4d81192c"
+        }
+      ],
+      "purl": "pkg:rpm/python3-py@1.11.0-1",
+      "type": "library",
+      "version": "1.11.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

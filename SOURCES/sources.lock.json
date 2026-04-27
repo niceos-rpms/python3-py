@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "py-1.11.0.tar.gz",
+      "gost12": "94885cab12cfda0638580b188423dc04b2495ea825b085dd147d829239348e95",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "py-1.11.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/98/ff/fec109ceb715d2a6b4c4a85a61af3b40c723a961e8828319fbcb15b868dc/py-1.11.0.tar.gz",
+      "sha256": "51c75c4126074b472f746a24399ad32f6053d1b34b68d2fa41e558e6f4a98719",
+      "size": 207796,
+      "token": "https://files.pythonhosted.org/packages/98/ff/fec109ceb715d2a6b4c4a85a61af3b40c723a961e8828319fbcb15b868dc/py-1.11.0.tar.gz",
+      "wanted": "py-1.11.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-py",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.11.0-1",
+    "name": "python3-py",
+    "release": "1",
+    "version": "1.11.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-py.spec",
+    "gost12": "c899b2dfcc78cf7e0fc38d309834c091311e4119ea5d0e0503b51aeae0f14fe0",
+    "preprocessed_sha256": "ebcd03f3215a5cdbcb8e7d0cfa0ae92b916c5b07ab7467bcc75d9ce378745d9f",
+    "sha256": "0371381c5cc2305a869480ad08325796bf21c92d9ad733a3e1c0a03300cd236e"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:pytest-dev:py:*:*:*:*:*:*:*:*",
+      "reason": "github pytest-dev/py"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-py:python3-py:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/py@1.11.0",
+    "purl_rpm": "pkg:rpm/python3-py@1.11.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "py",
+      "version": "1.11.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "82a1cdc1c9b4db12bf53fb4cc653ee926d646037c0a6fe499ca56d9b4d81192c",
+  "metadata_format": 2,
+  "package_dir": "python3-py",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-py.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "py-1.11.0.tar.gz",
+        "gost12": "94885cab12cfda0638580b188423dc04b2495ea825b085dd147d829239348e95",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "py-1.11.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/98/ff/fec109ceb715d2a6b4c4a85a61af3b40c723a961e8828319fbcb15b868dc/py-1.11.0.tar.gz",
+        "sha256": "51c75c4126074b472f746a24399ad32f6053d1b34b68d2fa41e558e6f4a98719",
+        "size": 207796,
+        "token": "https://files.pythonhosted.org/packages/98/ff/fec109ceb715d2a6b4c4a85a61af3b40c723a961e8828319fbcb15b868dc/py-1.11.0.tar.gz",
+        "wanted": "py-1.11.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.11.0-1",
+    "gost12": "c899b2dfcc78cf7e0fc38d309834c091311e4119ea5d0e0503b51aeae0f14fe0",
+    "license": "MIT",
+    "name_tag": "python3-py",
+    "preprocessed_sha256": "ebcd03f3215a5cdbcb8e7d0cfa0ae92b916c5b07ab7467bcc75d9ce378745d9f",
+    "release": "1",
+    "sha256": "0371381c5cc2305a869480ad08325796bf21c92d9ad733a3e1c0a03300cd236e",
+    "summary": "Python3 helper library (py)",
+    "url": "https://github.com/pytest-dev/py",
+    "version": "1.11.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "pytest-dev/py"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "github.com"
+    ]
+  }
+}
